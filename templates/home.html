@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - Job Tracker{% endblock %}
+
+{% block content %}
+<h2 class="mb-4 fw-bold text-secondary">Dashboard Summary</h2>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="card text-white bg-primary shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Total Applications</h5>
+                <p class="display-4 font-weight-bold mb-0">{{ total }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-info shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Applied</h5>
+                <p class="display-4 font-weight-bold mb-0">{{ applied }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-dark bg-warning shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Interview</h5>
+                <p class="display-4 font-weight-bold mb-0">{{ interview }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-secondary shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Offer</h5>
+                <p class="display-4 font-weight-bold mb-0">{{ offer }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Accepted</h5>
+                <p class="display-4 font-weight-bold mb-0">{{ accepted }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-danger shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Rejected</h5>
+                <p class="display-4 font-weight-bold mb-0">{{ rejected }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
